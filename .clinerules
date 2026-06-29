@@ -1,0 +1,13 @@
+# Project rules
+
+- This project is a modular story-to-TikTok video generator.
+- Do not implement live scraping first.
+- Start with local file ingestion from story_inbox/.
+- Keep stages separate: ingest, normalize, split, tts, captions, render, publish.
+- Never rewrite unrelated files.
+- Ask before adding new dependencies.
+- Prefer small incremental commits.
+- Every feature must be testable from CLI.
+- Store intermediate outputs in temp/ and final videos in output/.
+- All timing, voice, subtitle, and render settings must be configurable.
+- Use JSON manifests between stages.
